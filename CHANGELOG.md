@@ -9,6 +9,8 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 
 ## [Unreleased]
 
+## [2026-12-28]
+
 ### Gewijzigd
 - Credits in de footer: "website by mieras.xyz" in plaats van "design + development allthis.digital".
 - Repo verhuisd van `astrobuildclub` naar `mieras`; links en bedrijf in README, `AGENTS.md` en `package.json` bijgewerkt.

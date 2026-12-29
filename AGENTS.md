@@ -30,4 +30,5 @@ Lees eerst `README.md` voor context en `CHANGELOG.md` voor recente wijzigingen.
 - Filmposters (`ProjectItem.astro`) alleen een `width` geven: met een `height` erbij snijdt Astro ze bij.
 - `FilmList.astro` haalt de films tijdens de build op bij een Google Apps Script. Mislukt dat, dan slaagt de build met een lege lijst. Controleer elke preview op de filmlijst.
 - Projecten staan als Markdown in `src/content/projects/`. Een wijziging daar start wel een Netlify-build (zie `ignore` in `netlify.toml`).
+- Verandert er een project in `src/content/projects/` of de tekst over Jeffrey, werk dan ook `public/llms.txt` bij. Een nieuwe pagina komt vanzelf in de sitemap; hoort hij daar niet in, sluit hem dan uit in `astro.config.mjs`.
 - De Netlify-site heet `jdr2024` (de oude site `jeffreyderoode` is uit 2024 en niet meer gekoppeld).

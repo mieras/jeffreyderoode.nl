@@ -4,3 +4,4 @@ Allow: /
 User-agent: *
 Allow: /
 
+Sitemap: https://jeffreyderoode.nl/sitemap-index.xml

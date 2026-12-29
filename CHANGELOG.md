@@ -12,6 +12,7 @@ Eerdere wijzigingen (vóór oktober 2026) staan alleen in de git-geschiedenis.
 ### Toegevoegd
 - Sitemap op `/sitemap-index.xml` via `@astrojs/sitemap`, zonder de e-mailhandtekening (`/jdr-signature/`). `robots.txt` en de `<head>` verwijzen ernaar.
 - `/llms.txt`: samenvatting van Jeffrey, zijn diensten en de uitgelichte documentaires voor AI-assistenten.
+- `noindex` op de e-mailhandtekening (`/jdr-signature/`), zodat die niet in zoekresultaten komt.
 
 ## [2026-12-28]
 

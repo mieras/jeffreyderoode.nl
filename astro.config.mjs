@@ -1,10 +1,15 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://jeffreyderoode.nl/',
 	// Astro 7 haalt standaard spaties tussen regels weg (JSX-regels). Dan plakken de titels in de marquee aan elkaar.
 	compressHTML: true,
+	integrations: [
+		// Geen lastmod: er is geen echte wijzigingsdatum. De e-mailhandtekening is geen pagina voor bezoekers.
+		sitemap({ filter: (page) => !page.includes('/jdr-signature') }),
+	],
 	vite: {
 		build: {
 			// Ook oudere iPhones en iPads (vanaf iOS 15.4). De standaard van Vite 8 schrijft media queries als (width >= 768px),
